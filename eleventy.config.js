@@ -64,6 +64,7 @@ export default function (eleventyConfig) {
     'src/assets/img/og': 'assets/img/og',
     'src/favicon.svg': 'favicon.svg',
     'src/favicon.ico': 'favicon.ico',
+    'src/google42712e14369bec5d.html': 'google42712e14369bec5d.html',
   });
 
   eleventyConfig.addGlobalData('csp', {
