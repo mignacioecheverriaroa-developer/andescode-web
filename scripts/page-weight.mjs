@@ -6,7 +6,9 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import puppeteer from 'puppeteer';
 import { serve } from './serve.mjs';
 
-const BUDGET_HOME = 500 * 1024;
+// Presupuesto de la portada recorrida ENTERA (todas las fotos diferidas cargadas). Con el diseño
+// de fotografía protagonista (dic. 2026) la primera pantalla pesa ~190 KB y el total ~640 KB.
+const BUDGET_HOME = 700 * 1024;
 const PORT = 4323;
 const pages = [
   '/',
@@ -65,7 +67,7 @@ console.table(
 );
 const home = results.find((r) => r.path === '/');
 if (home.bytes > BUDGET_HOME) {
-  console.error(`La portada pesa ${home.kb} KB y supera el presupuesto de 500 KB.`);
+  console.error(`La portada pesa ${home.kb} KB y supera el presupuesto de 700 KB.`);
   process.exit(1);
 }
-console.log(`✔ Portada: ${home.kb} KB (presupuesto 500 KB)`);
+console.log(`✔ Portada: ${home.kb} KB (presupuesto 700 KB)`);
