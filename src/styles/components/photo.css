@@ -3,7 +3,11 @@
    titulares anchos (Archivo expandido) y fotos como protagonistas.
    Este archivo va después de home.css: redefine bloques existentes y agrega los nuevos. */
 
-/* --- Base de página --- */
+/* --- Base de página ---
+   Rendimiento del scroll: el desenfoque (backdrop-filter) se recalcula en cada cuadro mientras
+   la página se mueve, así que solo lo usan los elementos fijos (encabezado, navegación de
+   secciones, barra móvil) y los que están sobre la foto del hero. Las tarjetas sobre fondo
+   liso usan un color semitransparente, que se ve igual y no cuesta nada. */
 .bento__photo picture,
 .photo-frame picture,
 .service-card__photo picture,
@@ -95,8 +99,7 @@ h2 {
   backdrop-filter: none;
   transition:
     background-color 300ms var(--ease),
-    border-color 300ms var(--ease),
-    backdrop-filter 300ms var(--ease);
+    border-color 300ms var(--ease);
 }
 
 /* El encabezado fijo no debe tapar el contenido de las páginas internas. */
@@ -242,7 +245,6 @@ main {
   background: var(--color-glass);
   border-color: var(--color-glass-border);
   border-radius: var(--radius-l);
-  backdrop-filter: blur(12px);
 }
 
 .advantage::after {
@@ -475,7 +477,6 @@ main {
   background: rgb(10 19 34 / 62%);
   border: 1px solid rgb(255 255 255 / 16%);
   border-radius: var(--radius-pill);
-  backdrop-filter: blur(14px);
   color: #fff;
   font-size: var(--step--1);
   font-weight: 600;
@@ -559,7 +560,6 @@ main {
   background: var(--color-glass);
   border: 1px solid var(--color-glass-border);
   border-radius: var(--radius-l);
-  backdrop-filter: blur(14px);
 }
 
 /* --- Cobertura sobre foto de Santiago --- */
@@ -606,7 +606,6 @@ main {
   background: var(--color-glass);
   border: 1px solid var(--color-glass-border);
   border-radius: var(--radius-l);
-  backdrop-filter: blur(14px);
 }
 
 /* --- Pie de página: línea alpenglow arriba --- */

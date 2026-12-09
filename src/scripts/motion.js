@@ -30,6 +30,18 @@ function initHeaderShadow() {
   update();
 }
 
+// Desplaza SOLO la lista de la navegación de secciones (en horizontal) para que el enlace activo
+// se vea. No usar scrollIntoView: también mueve la página y, con el scroll suave activo, pelea con
+// la rueda del mouse y hace que la página "se devuelva" al cambiar de sección.
+function revealInList(link) {
+  const list = link.closest('.section-nav__list');
+  if (!list || list.scrollWidth <= list.clientWidth) return;
+  const start = link.offsetLeft - list.offsetLeft;
+  const end = start + link.offsetWidth;
+  if (start < list.scrollLeft) list.scrollLeft = start;
+  else if (end > list.scrollLeft + list.clientWidth) list.scrollLeft = end - list.clientWidth;
+}
+
 // Marca en la navegación de secciones la que está en pantalla.
 function initSectionSpy() {
   const links = [...document.querySelectorAll('.section-nav a[href^="#"]')];
@@ -43,7 +55,7 @@ function initSectionSpy() {
         const link = byId.get(entry.target.id);
         if (link) {
           link.setAttribute('aria-current', 'true');
-          link.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+          revealInList(link);
         }
       });
     },

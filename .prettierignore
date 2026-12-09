@@ -7,3 +7,4 @@ src/assets/
 src/favicon.svg
 tools/brand/og-pages.json
 *.njk
+src/google*.html
