@@ -1,5 +1,35 @@
 [
   {
+    "id": "marcelo-andrades",
+    "name": "Marcelo Andrades",
+    "image": "src/assets/img/proyectos/marcelo-andrades.png",
+    "url": "https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/",
+    "repo": "https://github.com/mignacioecheverriaroa-developer/marcelo-andrades-web",
+    "stack": ["HTML5", "CSS3", "JavaScript", "Schema.org", "GitHub Pages"],
+    "es": {
+      "type": "Sitio web corporativo",
+      "summary": "Sitio para una empresa de Smart Grid Group dedicada al arriendo y reparación en terreno de grupos electrógenos y motores diésel.",
+      "challenge": "Transmitir respaldo técnico de primer nivel y convertir visitas en solicitudes de atención, sobre todo desde el celular y en situaciones de urgencia.",
+      "work": [
+        "Identidad visual del cliente aplicada al sitio completo",
+        "Franja de urgencia y barra fija de contacto por WhatsApp",
+        "Secciones de ingeniería y estándares de calidad y medio ambiente",
+        "SEO local con datos estructurados y tarjeta para compartir"
+      ]
+    },
+    "en": {
+      "type": "Corporate website",
+      "summary": "Website for a Smart Grid Group company that rents and repairs diesel generator sets and engines on site.",
+      "challenge": "Convey top-tier technical backing and turn visits into service requests, especially on phones and in urgent situations.",
+      "work": [
+        "Client's visual identity applied across the site",
+        "Urgency banner and sticky WhatsApp contact bar",
+        "Engineering and quality/environmental standards sections",
+        "Local SEO with structured data and a share card"
+      ]
+    }
+  },
+  {
     "id": "netvolt",
     "name": "NetVolt Solutions",
     "image": "src/assets/img/proyectos/netvoltsoluciones.png",
